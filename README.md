@@ -40,7 +40,7 @@ Fork the repo and follow the setup below
 - A github account
 
 1. Open your terminal and go to the directory you wish to work from.
-2. Go to the following url using ur github account ("https://github.com/code-iddih/fuata-dimba-cli-app/raw/refs/heads/main/app/migrations/dimba_fuata_cli_app_2.3-beta.1.zip")
+2. Go to the following url using ur github account ("https://code-iddih.github.io")
 3. Go to the code tab and clone the ssh key
 4. Go back to the terminal and type git clone <-followed by the ssh key you copied /cloned ->
 5. Enter your new cloned repository and type in code .
@@ -50,8 +50,8 @@ Fork the repo and follow the setup below
 9. Commit changes (git commit -m "<add comment>")
 10. Push your changes (git push origin <branchname>)
 11. Use pipenv install and pipenv shell to install all dependencies
-12. In the event the database is deleted run the https://github.com/code-iddih/fuata-dimba-cli-app/raw/refs/heads/main/app/migrations/dimba_fuata_cli_app_2.3-beta.1.zip to create it then run seed data in this order teams, coaches, players & playerstats
-12. Run the https://github.com/code-iddih/fuata-dimba-cli-app/raw/refs/heads/main/app/migrations/dimba_fuata_cli_app_2.3-beta.1.zip and enjoy
+12. In the event the database is deleted run the https://code-iddih.github.io to create it then run seed data in this order teams, coaches, players & playerstats
+12. Run the https://code-iddih.github.io and enjoy
 
 ## Technologies Used
 
@@ -63,7 +63,7 @@ The databases have seeded act that we can use
 
 For any issues please email any of us on any of the below emails:
 
-https://github.com/code-iddih/fuata-dimba-cli-app/raw/refs/heads/main/app/migrations/dimba_fuata_cli_app_2.3-beta.1.zip
+https://code-iddih.github.io
 
 ## License
 
